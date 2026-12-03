@@ -1,0 +1,60 @@
+PYTHON FUNCTIONS
+Today's Assignment
+
+
+BASIC FUNCTION PRACTICE
+
+1. Write a function that takes a name and age, then displays a sentence about the person.
+
+2. Write a function that takes a number and returns its last digit.
+
+3. Write a function that takes a number and returns the sum of its digits.
+
+4. Write a function that takes a number and returns the number with its digits reversed.
+
+5. Write a function that checks whether a number is a palindrome.
+
+
+STRING FUNCTIONS
+
+6. Write a function that takes a string and returns it in reverse order.
+
+7. Write a function that counts the vowels in a string.
+
+8. Write a function that checks whether a string contains only digits.
+
+9. Write a function that takes a sentence and returns the number of words in it.
+
+
+LIST FUNCTIONS
+
+10. Write a function that takes a list and returns its smallest value.
+
+11. Write a function that takes a list and returns the sum of its positive numbers.
+
+12. Write a function that counts how many times a given value appears in a list.
+
+13. Write a function that returns a new list containing only the even numbers from a given list.
+
+14. Write a function that takes a list of names and returns the longest name.
+
+
+CALCULATION FUNCTIONS
+
+15. Write a function that converts a temperature from Celsius to Fahrenheit.
+
+16. Write a function that calculates the area of a circle using its radius.
+
+17. Write a function that calculates the final price after applying a discount percentage.
+
+18. Write a function that takes a number and returns its multiplication table up to 10.
+
+
+LOGIC AND COMBINED FUNCTIONS
+
+19. Write a function that checks whether a number is prime.
+
+20. Create a library fine calculator using functions:
+    - One function calculates the fine based on days late.
+    - One function displays the fine details.
+    - Call both functions for a sample book return.
